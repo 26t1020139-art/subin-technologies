@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giải pháp công nghệ — SUBIN Technologies</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="assets/js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/giai-phap-0.css"><meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="assets/css/style.css"><link rel="icon" href="assets/images/logo-49b3481.png"></head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant/50">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-18 flex items-center justify-between gap-4 py-3">
+        <a href="index.html" class="flex items-center shrink-0" aria-label="SUBIN Technologies Trang chủ">
+          <img src="assets/images/logo-49b3481.png" alt="SUBIN Technologies" class="h-9 w-auto object-contain">
+        </a>
+
+        <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-6">
+          <a href="index.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change">Trang chủ</a>
+          <a href="ve-chung-toi.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change">Về chúng tôi</a>
+          <a href="giai-phap.html" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1">Giải pháp</a>
+          <a href="san-pham.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change">Sản phẩm</a>
+          <a href="nghien-cuu.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change">Nghiên cứu</a>
+          <a href="tin-tuc.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change">Tin tức</a>
+          <a href="tuyen-dung.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change">Tuyển dụng</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" id="header-search-toggle" aria-label="Tìm kiếm" class="inline-flex items-center justify-center w-10 h-10 rounded text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </button>
+          <a href="lien-he.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Liên hệ</span>
+          </a>
+          <button type="button" id="mobile-menu-toggle" aria-label="Mở menu điều hướng" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded text-light-on-surface hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="header-search-bar" hidden class="border-t border-light-outline-variant/40 bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-3 flex items-center gap-3">
+          <span class="material-symbols-outlined text-light-outline text-title-lg" aria-hidden="true">search</span>
+          <input type="search" placeholder="Tìm kiếm sản phẩm, giải pháp hoặc tin tức..." class="w-full rounded border border-light-outline-variant bg-light-surface px-3.5 py-2 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary" aria-label="Tìm kiếm website">
+          <a href="san-pham.html" class="shrink-0 inline-flex items-center px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md">Tìm</a>
+        </div>
+      <div id="site-search-results" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-3" aria-live="polite" hidden=""></div></div>
+
+      <nav id="mobile-nav-drawer" hidden aria-label="Điều hướng di động" class="lg:hidden border-t border-light-outline-variant/40 bg-light-surface px-gutter-md py-4 flex flex-col gap-2">
+        <a href="index.html" class="px-3 py-2 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">Trang chủ</a>
+        <a href="ve-chung-toi.html" class="px-3 py-2 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">Về chúng tôi</a>
+        <a href="giai-phap.html" class="px-3 py-2 rounded bg-light-surface-container text-light-primary font-label text-label-lg">Giải pháp công nghệ</a>
+        <a href="san-pham.html" class="px-3 py-2 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">Sản phẩm</a>
+        <a href="nghien-cuu.html" class="px-3 py-2 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">Nghiên cứu và đổi mới</a>
+        <a href="tin-tuc.html" class="px-3 py-2 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">Tin tức</a>
+        <a href="tuyen-dung.html" class="px-3 py-2 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">Tuyển dụng</a>
+        <a href="lien-he.html" class="mt-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary text-center font-label text-label-lg">Liên hệ</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <section class="bg-light-surface-container-low py-section-sm md:py-section-lg border-b border-light-outline-variant/40">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-4 max-w-3xl">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Giải pháp công nghệ</span>
+          <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+            Bốn lĩnh vực hoạt động cốt lõi của SUBIN Technologies
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            Chúng tôi cung cấp giải pháp công nghệ toàn diện từ nghiên cứu trí tuệ nhân tạo đến xây dựng hệ thống phần mềm và chuyển đổi số cho tổ chức.
+          </p>
+        </div>
+      </section>
+
+      <!-- 4 Lĩnh vực hoạt động chính -->
+      <section class="py-section-sm md:py-section-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-12">
+
+          <!-- Lĩnh vực 1: Trí tuệ nhân tạo -->
+          <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-light-surface-container-low border border-light-outline-variant/50 rounded-lg p-6 md:p-8">
+            <div class="lg:col-span-5">
+              <img src="assets/images/giai-phap-1-ea03e9e.webp" alt="Giải pháp Trí tuệ nhân tạo" class="w-full aspect-[4/3] object-cover rounded-md">
+            </div>
+            <div class="lg:col-span-7 flex flex-col gap-4">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Lĩnh vực 01</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Trí tuệ nhân tạo</h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                Phát triển các mô hình học máy, xử lý ngôn ngữ tự nhiên tiếng Việt và phân tích dữ liệu thông minh giúp tự động hóa quy trình chăm sóc khách hàng, tra cứu tri thức và hỗ trợ ra quyết định.
+              </p>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                <li class="flex items-center gap-2 font-body text-body-md text-light-on-surface">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  Trợ lý ảo tiếng Việt chuyên ngành
+                </li>
+                <li class="flex items-center gap-2 font-body text-body-md text-light-on-surface">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  Hệ thống gợi ý và cá nhân hóa
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Lĩnh vực 2: Phát triển phần mềm -->
+          <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-light-surface border border-light-outline-variant/50 rounded-lg p-6 md:p-8">
+            <div class="lg:col-span-7 flex flex-col gap-4 order-2 lg:order-1">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Lĩnh vực 02</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Phát triển phần mềm</h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                Thiết kế và lập trình các nền tảng web, ứng dụng di động và hệ thống quản trị theo yêu cầu với kiến trúc sạch, tối ưu tốc độ tải và khả năng mở rộng linh hoạt.
+              </p>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                <li class="flex items-center gap-2 font-body text-body-md text-light-on-surface">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  Ứng dụng Web &amp; Cloud-native
+                </li>
+                <li class="flex items-center gap-2 font-body text-body-md text-light-on-surface">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  Tích hợp API và bảo mật dữ liệu
+                </li>
+              </ul>
+            </div>
+            <div class="lg:col-span-5 order-1 lg:order-2">
+              <img src="assets/images/giai-phap-2-6753081.webp" alt="Phát triển phần mềm chuyên nghiệp" class="w-full aspect-[4/3] object-cover rounded-md" loading="lazy">
+            </div>
+          </article>
+
+          <!-- Lĩnh vực 3: Chuyển đổi số -->
+          <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-light-surface-container-low border border-light-outline-variant/50 rounded-lg p-6 md:p-8">
+            <div class="lg:col-span-5">
+              <img src="assets/images/index-2-7ec642e.webp" alt="Chuyển đổi số doanh nghiệp" class="w-full aspect-[4/3] object-cover rounded-md" loading="lazy">
+            </div>
+            <div class="lg:col-span-7 flex flex-col gap-4">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Lĩnh vực 03</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Chuyển đổi số</h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                Đồng hành cùng tổ chức giáo dục và doanh nghiệp vừa và nhỏ trong hành trình chuẩn hóa quy trình, số hóa tài liệu và xây dựng hệ sinh thái làm việc không giấy tờ.
+              </p>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                <li class="flex items-center gap-2 font-body text-body-md text-light-on-surface">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  Số hóa quy trình vận hành nội bộ
+                </li>
+                <li class="flex items-center gap-2 font-body text-body-md text-light-on-surface">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  Báo cáo trực quan theo thời gian thực
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Lĩnh vực 4: Nghiên cứu và đổi mới sáng tạo -->
+          <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-light-surface border border-light-outline-variant/50 rounded-lg p-6 md:p-8">
+            <div class="lg:col-span-7 flex flex-col gap-4 order-2 lg:order-1">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Lĩnh vực 04</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Nghiên cứu và đổi mới sáng tạo</h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                Ươm tạo các ý tưởng sản phẩm mới gắn liền với cộng đồng sinh viên, du lịch văn hóa địa phương và trải nghiệm số nhân văn, tạo nền tảng cho các sản phẩm tương lai.
+              </p>
+              <div>
+                <a href="nghien-cuu.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:text-light-primary-container">
+                  <span data-design-text-token="label-lg">Xem hoạt động nghiên cứu</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <div class="lg:col-span-5 order-1 lg:order-2">
+              <img src="assets/images/index-7-97297d1.webp" alt="Nghiên cứu và đổi mới sáng tạo" class="w-full aspect-[4/3] object-cover rounded-md" loading="lazy">
+            </div>
+          </article>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface border-t border-brand-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-12 flex flex-col gap-10">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+          <div class="md:col-span-5 flex flex-col gap-4">
+            <div class="inline-flex items-center bg-brand-white px-3 py-2 rounded w-fit">
+              <img src="assets/images/logo-49b3481.png" alt="SUBIN Technologies" class="h-8 w-auto object-contain" loading="lazy">
+            </div>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-brand-cyan">Technology for a Better Tomorrow.</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-brand-gray/80 max-w-md">Công ty công nghệ hoạt động trong lĩnh vực trí tuệ nhân tạo, phát triển phần mềm, chuyển đổi số và nghiên cứu đổi mới sáng tạo.</p>
+          </div>
+          <div class="md:col-span-3 flex flex-col gap-3">
+            <h3 data-design-text-token="title-md" class="font-headline text-title-md text-brand-white">Khám phá</h3>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-brand-gray/80">
+              <li><a href="index.html" class="hover:text-brand-cyan transition-colors">Trang chủ</a></li>
+              <li><a href="ve-chung-toi.html" class="hover:text-brand-cyan transition-colors">Về chúng tôi</a></li>
+              <li><a href="giai-phap.html" class="hover:text-brand-cyan transition-colors">Giải pháp công nghệ</a></li>
+              <li><a href="nghien-cuu.html" class="hover:text-brand-cyan transition-colors">Nghiên cứu và đổi mới</a></li>
+            </ul>
+          </div>
+          <div class="md:col-span-4 flex flex-col gap-3">
+            <h3 data-design-text-token="title-md" class="font-headline text-title-md text-brand-white">Kết nối</h3>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-brand-gray/80">
+              <li><a href="san-pham.html" class="hover:text-brand-cyan transition-colors">Sản phẩm</a></li>
+              <li><a href="tin-tuc.html" class="hover:text-brand-cyan transition-colors">Tin tức &amp; Sự kiện</a></li>
+              <li><a href="tuyen-dung.html" class="hover:text-brand-cyan transition-colors">Tuyển dụng</a></li>
+              <li><a href="lien-he.html" class="hover:text-brand-cyan transition-colors">Liên hệ</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="border-t border-brand-white/15 pt-6 flex flex-col gap-3">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-brand-gray/80">SUBIN Technologies là thương hiệu giả định được xây dựng phục vụ đồ án học phần Lập trình Web tại Trường Đại học Khoa học, Đại học Huế. Website không thực hiện hoạt động kinh doanh thực tế. Các sản phẩm, tin tức và thông tin tuyển dụng đều là nội dung minh họa cho đồ án.</p>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-brand-gray/60">© 2026 SUBIN Technologies. Bản quyền thuộc về nhóm thực hiện đồ án Lập trình Web.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="assets/js/giai-phap.js"></script>
+
+
+<script src="assets/js/site.js"></script></body></html>

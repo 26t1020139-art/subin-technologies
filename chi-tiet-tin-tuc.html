@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi tiết tin tức — SUBIN Technologies</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="assets/js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/chi-tiet-tin-tuc-0.css"><meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="assets/css/style.css"><link rel="icon" href="assets/images/logo-49b3481.png"></head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant/50">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-18 flex items-center justify-between gap-4 py-3">
+        <a href="index.html" class="flex items-center shrink-0" aria-label="SUBIN Technologies Trang chủ">
+          <img src="assets/images/logo-49b3481.png" alt="SUBIN Technologies" class="h-9 w-auto object-contain">
+        </a>
+
+        <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-6">
+          <a href="index.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change">Trang chủ</a>
+          <a href="ve-chung-toi.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change">Về chúng tôi</a>
+          <a href="giai-phap.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change">Giải pháp</a>
+          <a href="san-pham.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change">Sản phẩm</a>
+          <a href="nghien-cuu.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change">Nghiên cứu</a>
+          <a href="tin-tuc.html" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1">Tin tức</a>
+          <a href="tuyen-dung.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 transition-colors duration-state-change">Tuyển dụng</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" id="header-search-toggle" aria-label="Tìm kiếm" class="inline-flex items-center justify-center w-10 h-10 rounded text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </button>
+          <a href="lien-he.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Liên hệ</span>
+          </a>
+          <button type="button" id="mobile-menu-toggle" aria-label="Mở menu điều hướng" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded text-light-on-surface hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="header-search-bar" hidden class="border-t border-light-outline-variant/40 bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-3 flex items-center gap-3">
+          <span class="material-symbols-outlined text-light-outline text-title-lg" aria-hidden="true">search</span>
+          <input type="search" placeholder="Tìm kiếm sản phẩm, giải pháp hoặc tin tức..." class="w-full rounded border border-light-outline-variant bg-light-surface px-3.5 py-2 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary" aria-label="Tìm kiếm website">
+          <a href="san-pham.html" class="shrink-0 inline-flex items-center px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md">Tìm</a>
+        </div>
+      <div id="site-search-results" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pb-3" aria-live="polite" hidden=""></div></div>
+
+      <nav id="mobile-nav-drawer" hidden aria-label="Điều hướng di động" class="lg:hidden border-t border-light-outline-variant/40 bg-light-surface px-gutter-md py-4 flex flex-col gap-2">
+        <a href="index.html" class="px-3 py-2 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">Trang chủ</a>
+        <a href="ve-chung-toi.html" class="px-3 py-2 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">Về chúng tôi</a>
+        <a href="giai-phap.html" class="px-3 py-2 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">Giải pháp công nghệ</a>
+        <a href="san-pham.html" class="px-3 py-2 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">Sản phẩm</a>
+        <a href="nghien-cuu.html" class="px-3 py-2 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">Nghiên cứu và đổi mới</a>
+        <a href="tin-tuc.html" class="px-3 py-2 rounded bg-light-surface-container text-light-primary font-label text-label-lg">Tin tức</a>
+        <a href="tuyen-dung.html" class="px-3 py-2 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">Tuyển dụng</a>
+        <a href="lien-he.html" class="mt-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary text-center font-label text-label-lg">Liên hệ</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <article class="py-section-sm md:py-section-lg bg-light-surface">
+        <div class="max-w-4xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-6">
+          <div>
+            <a href="tin-tuc.html" class="inline-flex items-center gap-2 font-label text-label-lg text-light-primary hover:text-light-primary-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span data-design-text-token="label-lg">Quay lại trang tin tức</span>
+            </a>
+          </div>
+
+          <header class="flex flex-col gap-3">
+            <div class="flex flex-wrap items-center gap-3">
+              <span data-design-text-token="label-md" class="px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Sự kiện</span>
+              <time datetime="2026-12-15" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">Ngày đăng: 15/12/2026</time>
+              <span data-design-text-token="label-md" class="px-3 py-1 rounded-full bg-light-surface-container text-light-primary font-label text-label-md">Tin minh họa đồ án</span>
+            </div>
+            <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+              CEO Nguyễn Ngọc Phước chia sẻ về tương lai của AI tại Diễn đàn Trí tuệ nhân tạo miền Trung 2026
+            </h1>
+          </header>
+
+          <div class="rounded-lg overflow-hidden border border-light-outline-variant/50">
+            <img src="assets/images/index-8-0f1332d.webp" alt="CEO Nguyễn Ngọc Phước chia sẻ tại Diễn đàn Trí tuệ nhân tạo miền Trung 2026" class="w-full aspect-video object-cover">
+          </div>
+
+          <div class="flex flex-col gap-5 font-body text-body-lg text-light-on-surface-variant text-pretty">
+            <p>
+              Ngày 15/12/2026, ông Nguyễn Ngọc Phước — Nhà sáng lập kiêm Tổng Giám đốc SUBIN Technologies — đã có bài chia sẻ chuyên đề tại Diễn đàn Trí tuệ nhân tạo miền Trung 2026 về tiềm năng ứng dụng trí tuệ nhân tạo trong doanh nghiệp, giáo dục và đời sống.
+            </p>
+            <p>
+              Trong phần trình bày, CEO Nguyễn Ngọc Phước nhấn mạnh vai trò của các giải pháp AI thực tiễn, dễ tiếp cận và tối ưu chi phí vận hành, giúp doanh nghiệp nâng cao hiệu suất làm việc đồng thời hỗ trợ sinh viên và giảng viên trong học tập, nghiên cứu.
+            </p>
+            <p>
+              Bên cạnh định hướng công nghệ lõi, SUBIN Technologies cũng giới thiệu các ý tưởng sản phẩm cộng đồng như EVERLIGHT, BookCycle và Student Hub nhằm minh họa cách công nghệ số có thể mang lại giá trị bền vững cho đời sống hằng ngày.
+            </p>
+            <p>
+              <em>Lưu ý: Đây là bài viết tin tức minh họa được xây dựng phục vụ đồ án học phần Lập trình Web.</em>
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-light-outline-variant/50">
+            <a href="tin-tuc.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-surface-container-low transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Quay lại trang tin tức</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Danh sách bài viết liên quan -->
+      <section class="py-section-sm md:py-section-lg bg-light-surface-container-low border-t border-light-outline-variant/40">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-6">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Bài viết liên quan</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <a href="tin-1.html" class="group bg-light-surface border border-light-outline-variant/60 rounded-md overflow-hidden hover:border-light-primary transition-colors flex flex-col h-full">
+              <img src="assets/images/index-3-095a3cb.webp" alt="Giới thiệu bản thử nghiệm không gian lưu giữ ký ức EVERLIGHT" class="w-full aspect-video object-cover" loading="lazy">
+              <div class="p-5 flex flex-col gap-2">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">08/12/2026</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface group-hover:text-light-primary">Giới thiệu bản thử nghiệm không gian lưu giữ ký ức EVERLIGHT</h3>
+              </div>
+            </a>
+            <a href="tin-2.html" class="group bg-light-surface border border-light-outline-variant/60 rounded-md overflow-hidden hover:border-light-primary transition-colors flex flex-col h-full">
+              <img src="assets/images/index-2-7ec642e.webp" alt="SUBIN Technologies đồng hành cùng Ngày hội Công nghệ Sinh viên 2026" class="w-full aspect-video object-cover" loading="lazy">
+              <div class="p-5 flex flex-col gap-2">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">02/12/2026</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface group-hover:text-light-primary">SUBIN Technologies đồng hành cùng Ngày hội Công nghệ Sinh viên 2026</h3>
+              </div>
+            </a>
+            <a href="tin-3.html" class="group bg-light-surface border border-light-outline-variant/60 rounded-md overflow-hidden hover:border-light-primary transition-colors flex flex-col h-full">
+              <img src="assets/images/giai-phap-1-ea03e9e.webp" alt="Ứng dụng mô hình AI gọn nhẹ trong các nền tảng web giáo dục" class="w-full aspect-video object-cover" loading="lazy">
+              <div class="p-5 flex flex-col gap-2">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">24/11/2026</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface group-hover:text-light-primary">Ứng dụng mô hình AI gọn nhẹ trong các nền tảng web giáo dục</h3>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface border-t border-brand-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-12 flex flex-col gap-10">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+          <div class="md:col-span-5 flex flex-col gap-4">
+            <div class="inline-flex items-center bg-brand-white px-3 py-2 rounded w-fit">
+              <img src="assets/images/logo-49b3481.png" alt="SUBIN Technologies" class="h-8 w-auto object-contain" loading="lazy">
+            </div>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-brand-cyan">Technology for a Better Tomorrow.</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-brand-gray/80 max-w-md">Công ty công nghệ hoạt động trong lĩnh vực trí tuệ nhân tạo, phát triển phần mềm, chuyển đổi số và nghiên cứu đổi mới sáng tạo.</p>
+          </div>
+          <div class="md:col-span-3 flex flex-col gap-3">
+            <h3 data-design-text-token="title-md" class="font-headline text-title-md text-brand-white">Khám phá</h3>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-brand-gray/80">
+              <li><a href="index.html" class="hover:text-brand-cyan transition-colors">Trang chủ</a></li>
+              <li><a href="ve-chung-toi.html" class="hover:text-brand-cyan transition-colors">Về chúng tôi</a></li>
+              <li><a href="giai-phap.html" class="hover:text-brand-cyan transition-colors">Giải pháp công nghệ</a></li>
+              <li><a href="nghien-cuu.html" class="hover:text-brand-cyan transition-colors">Nghiên cứu và đổi mới</a></li>
+            </ul>
+          </div>
+          <div class="md:col-span-4 flex flex-col gap-3">
+            <h3 data-design-text-token="title-md" class="font-headline text-title-md text-brand-white">Kết nối</h3>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-brand-gray/80">
+              <li><a href="san-pham.html" class="hover:text-brand-cyan transition-colors">Sản phẩm</a></li>
+              <li><a href="tin-tuc.html" class="hover:text-brand-cyan transition-colors">Tin tức &amp; Sự kiện</a></li>
+              <li><a href="tuyen-dung.html" class="hover:text-brand-cyan transition-colors">Tuyển dụng</a></li>
+              <li><a href="lien-he.html" class="hover:text-brand-cyan transition-colors">Liên hệ</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="border-t border-brand-white/15 pt-6 flex flex-col gap-3">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-brand-gray/80">SUBIN Technologies là thương hiệu giả định được xây dựng phục vụ đồ án học phần Lập trình Web tại Trường Đại học Khoa học, Đại học Huế. Website không thực hiện hoạt động kinh doanh thực tế. Các sản phẩm, tin tức và thông tin tuyển dụng đều là nội dung minh họa cho đồ án.</p>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-brand-gray/60">© 2026 SUBIN Technologies. Bản quyền thuộc về nhóm thực hiện đồ án Lập trình Web.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="assets/js/chi-tiet-tin-tuc.js"></script>
+
+
+<script src="assets/js/site.js"></script></body></html>

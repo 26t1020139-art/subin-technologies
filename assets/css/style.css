@@ -1,0 +1,7 @@
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+.form-note{font-size:12px;color:#64748b;line-height:1.5}
+#site-search-results a{display:block;padding:8px 12px;border-radius:6px;color:#101b32;background:white;margin-bottom:4px}
+#site-search-results a:hover,#site-search-results a:focus{background:#e2e8f0}
+#site-search-results p{padding:8px 12px;color:#475569}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
